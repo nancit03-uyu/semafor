@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The traffic light worrks with a Circuit Desing, when the first traffic light the green light is on and the second traffic laght the red light is on
 
 ## How to test
 
